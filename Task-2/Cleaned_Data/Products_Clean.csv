@@ -1,0 +1,21 @@
+ProductID,ProductName,Category,SubCategory,UnitCost,ListPrice,Supplier
+P01,Laptop Pro 15,Electronics,Computers,720,980,Apex Supply
+P02,Tablet Air,Electronics,Computers,330,450,Nordic Trade
+P03,Smartphone X,Electronics,Mobile,480,690,Pacific Source
+P04,Smartwatch S,Electronics,Wearables,150,230,Global Parts
+P05,Wireless Headphones,Electronics,Audio,75,140,Apex Supply
+P06,Coffee Maker,Home & Kitchen,Appliances,48,95,Nordic Trade
+P07,Air Fryer,Home & Kitchen,Appliances,62,120,Pacific Source
+P08,Robot Vacuum,Home & Kitchen,Appliances,190,330,Global Parts
+P09,Blender Pro,Home & Kitchen,Appliances,35,70,Apex Supply
+P10,Running Sneakers,Fashion,Footwear,38,95,Nordic Trade
+P11,Winter Jacket,Fashion,Apparel,55,150,Pacific Source
+P12,Travel Backpack,Fashion,Accessories,24,65,Global Parts
+P13,Polarized Sunglasses,Fashion,Accessories,20,80,Apex Supply
+P14,Yoga Mat,Sports & Outdoors,Fitness,12,35,Nordic Trade
+P15,Camping Tent,Sports & Outdoors,Outdoor,85,170,Pacific Source
+P16,Cycling Helmet,Sports & Outdoors,Cycling,28,75,Global Parts
+P17,Dumbbell Set,Sports & Outdoors,Fitness,45,110,Apex Supply
+P18,Skincare Set,Beauty & Care,Skincare,22,85,Nordic Trade
+P19,Eau de Parfum,Beauty & Care,Fragrance,30,120,Pacific Source
+P20,Electric Toothbrush,Beauty & Care,Personal Care,28,79,Global Parts

@@ -1,0 +1,24 @@
+// ===== Power Pivot / Data Model measures (paste into Power Pivot > Calculation Area, or Excel > Measures > New Measure) =====
+Total Revenue := SUM ( Fact_Sales[NetRevenue] )
+Total COGS := SUM ( Fact_Sales[COGS] )
+Gross Profit := [Total Revenue] - [Total COGS]
+Gross Margin % := DIVIDE ( [Gross Profit], [Total Revenue] )
+Units Sold := SUM ( Fact_Sales[Quantity] )
+Orders := DISTINCTCOUNT ( Fact_Sales[OrderID] )
+Average Order Value := DIVIDE ( [Total Revenue], [Orders] )
+Discount Rate := 1 - DIVIDE ( [Total Revenue], SUM ( Fact_Sales[GrossRevenue] ) )
+Revenue PY := CALCULATE ( [Total Revenue], SAMEPERIODLASTYEAR ( Dim_Date[Date] ) )
+Revenue YoY % := DIVIDE ( [Total Revenue] - [Revenue PY], [Revenue PY] )
+Revenue YTD := TOTALYTD ( [Total Revenue], Dim_Date[Date] )
+Revenue Budget := CALCULATE ( SUM ( Fact_Finance[Budget] ), Fact_Finance[Line] = "Revenue" )
+Revenue vs Budget % := DIVIDE ( [Total Revenue] - [Revenue Budget], [Revenue Budget] )
+OpEx Actual := CALCULATE ( SUM ( Fact_Finance[Actual] ), NOT ( Fact_Finance[Line] IN { "Revenue", "COGS" } ) )
+OpEx Budget := CALCULATE ( SUM ( Fact_Finance[Budget] ), NOT ( Fact_Finance[Line] IN { "Revenue", "COGS" } ) )
+OpEx Variance (Bud - Act) := [OpEx Budget] - [OpEx Actual]
+EBIT := [Gross Profit] - [OpEx Actual]
+EBIT Margin % := DIVIDE ( [EBIT], [Total Revenue] )
+EBIT Budget := [Revenue Budget] - CALCULATE ( SUM ( Fact_Finance[Budget] ), Fact_Finance[Line] = "COGS" ) - [OpEx Budget]
+Items Below Reorder := SUMX ( Fact_Inventory, IF ( Fact_Inventory[StockOnHand] < Fact_Inventory[ReorderLevel], 1, 0 ) )
+Stock Below Reorder % := DIVIDE ( [Items Below Reorder], COUNTROWS ( Fact_Inventory ) )
+// Calculated columns (examples): Fact_Sales[NetRevenue] = Fact_Sales[Quantity] * RELATED ( Dim_Product[ListPrice] ) * ( 1 - Fact_Sales[Discount] )
+// Fact_Sales[Region] = RELATED ( Dim_Branch[Region] )

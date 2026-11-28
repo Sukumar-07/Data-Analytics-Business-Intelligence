@@ -1,0 +1,13 @@
+BranchID,City,Country,Region,Manager,OpenYear
+B01,New York,United States,Americas,Olivia Grant,2008
+B02,Toronto,Canada,Americas,Liam Chen,2012
+B03,Sao Paulo,Brazil,Americas,Marta Souza,2015
+B04,London,United Kingdom,Europe,Harry Wells,2006
+B05,Berlin,Germany,Europe,Anke Vogel,2011
+B06,Paris,France,Europe,Claire Dubois,2013
+B07,Singapore,Singapore,Asia Pacific,Wei Tan,2010
+B08,Sydney,Australia,Asia Pacific,Jack Morris,2014
+B09,Mumbai,India,Asia Pacific,Priya Nair,2016
+B10,Tokyo,Japan,Asia Pacific,Kenji Sato,2012
+B11,Dubai,United Arab Emirates,Middle East & Africa,Omar Haddad,2017
+B12,Johannesburg,South Africa,Middle East & Africa,Thabo Mokoena,2018
